@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: identity-service
+              uri: lb://identity-service
+              predicates:
+                - Path=/api/v1/auth/**
+
+            - id: expense-service
+              uri: lb://expense-service
+              predicates:
+                - Path=/api/v1/expenses/**

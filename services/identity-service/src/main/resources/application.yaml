@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: identity-service
+
+  config:
+    import: optional:configserver:http://localhost:8888
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/spendwise_identity
+    username: postgres
+    password: aman123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true

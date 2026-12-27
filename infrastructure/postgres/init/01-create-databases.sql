@@ -1,0 +1,2 @@
+CREATE DATABASE spendwise_identity;
+CREATE DATABASE spendwise_expense;
