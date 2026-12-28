@@ -1,4 +1,8 @@
 package com.spendwise.expense.exception;
 
-public class ExpenseNotFoundException {
+public class ExpenseNotFoundException extends RuntimeException {
+
+    public ExpenseNotFoundException(String message) {
+        super(message);
+    }
 }

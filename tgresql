@@ -1,0 +1,111 @@
+[35mplatform/api-gateway/mvnw[m[36m:[m[32m28[m[36m:[m#   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mplatform/api-gateway/mvnw[m[36m:[m[32m149[m[36m:[m  unset MVNW_VERBOSE MVNW_USERNAME MVNW_[1;31mPASSWORD[m MVNW_REPOURL || :
+[35mplatform/api-gateway/mvnw[m[36m:[m[32m189[m[36m:[mcase "${MVNW_[1;31mPASSWORD[m:+has-[1;31mpassword[m}" in
+[35mplatform/api-gateway/mvnw[m[36m:[m[32m190[m[36m:[m'') MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mplatform/api-gateway/mvnw[m[36m:[m[32m191[m[36m:[mhas-[1;31mpassword[m) [ -n "${MVNW_USERNAME-}" ] || MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mplatform/api-gateway/mvnw[m[36m:[m[32m207[m[36m:[m	  protected java.net.[1;31mPassword[mAuthentication get[1;31mPassword[mAuthentication()
+[35mplatform/api-gateway/mvnw[m[36m:[m[32m209[m[36m:[m	    return new java.net.[1;31mPassword[mAuthentication( System.getenv( "MVNW_USERNAME" ), System.getenv( "MVNW_[1;31mPASSWORD[m" ).toCharArray() );
+[35mplatform/api-gateway/mvnw.cmd[m[36m:[m[32m26[m[36m:[m@REM   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mplatform/api-gateway/mvnw.cmd[m[36m:[m[32m42[m[36m:[m@SET MVNW_[1;31mPASSWORD[m=
+[35mplatform/api-gateway/mvnw.cmd[m[36m:[m[32m131[m[36m:[mif ($env:MVNW_USERNAME -and $env:MVNW_[1;31mPASSWORD[m) {
+[35mplatform/api-gateway/mvnw.cmd[m[36m:[m[32m132[m[36m:[m  $webclient.Credentials = New-Object System.Net.NetworkCredential($env:MVNW_USERNAME, $env:MVNW_[1;31mPASSWORD[m)
+[35mplatform/config-server/mvnw[m[36m:[m[32m28[m[36m:[m#   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mplatform/config-server/mvnw[m[36m:[m[32m149[m[36m:[m  unset MVNW_VERBOSE MVNW_USERNAME MVNW_[1;31mPASSWORD[m MVNW_REPOURL || :
+[35mplatform/config-server/mvnw[m[36m:[m[32m189[m[36m:[mcase "${MVNW_[1;31mPASSWORD[m:+has-[1;31mpassword[m}" in
+[35mplatform/config-server/mvnw[m[36m:[m[32m190[m[36m:[m'') MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mplatform/config-server/mvnw[m[36m:[m[32m191[m[36m:[mhas-[1;31mpassword[m) [ -n "${MVNW_USERNAME-}" ] || MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mplatform/config-server/mvnw[m[36m:[m[32m207[m[36m:[m	  protected java.net.[1;31mPassword[mAuthentication get[1;31mPassword[mAuthentication()
+[35mplatform/config-server/mvnw[m[36m:[m[32m209[m[36m:[m	    return new java.net.[1;31mPassword[mAuthentication( System.getenv( "MVNW_USERNAME" ), System.getenv( "MVNW_[1;31mPASSWORD[m" ).toCharArray() );
+[35mplatform/config-server/mvnw.cmd[m[36m:[m[32m26[m[36m:[m@REM   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mplatform/config-server/mvnw.cmd[m[36m:[m[32m42[m[36m:[m@SET MVNW_[1;31mPASSWORD[m=
+[35mplatform/config-server/mvnw.cmd[m[36m:[m[32m131[m[36m:[mif ($env:MVNW_USERNAME -and $env:MVNW_[1;31mPASSWORD[m) {
+[35mplatform/config-server/mvnw.cmd[m[36m:[m[32m132[m[36m:[m  $webclient.Credentials = New-Object System.Net.NetworkCredential($env:MVNW_USERNAME, $env:MVNW_[1;31mPASSWORD[m)
+[35mplatform/discovery-server/mvnw[m[36m:[m[32m28[m[36m:[m#   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mplatform/discovery-server/mvnw[m[36m:[m[32m149[m[36m:[m  unset MVNW_VERBOSE MVNW_USERNAME MVNW_[1;31mPASSWORD[m MVNW_REPOURL || :
+[35mplatform/discovery-server/mvnw[m[36m:[m[32m189[m[36m:[mcase "${MVNW_[1;31mPASSWORD[m:+has-[1;31mpassword[m}" in
+[35mplatform/discovery-server/mvnw[m[36m:[m[32m190[m[36m:[m'') MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mplatform/discovery-server/mvnw[m[36m:[m[32m191[m[36m:[mhas-[1;31mpassword[m) [ -n "${MVNW_USERNAME-}" ] || MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mplatform/discovery-server/mvnw[m[36m:[m[32m207[m[36m:[m	  protected java.net.[1;31mPassword[mAuthentication get[1;31mPassword[mAuthentication()
+[35mplatform/discovery-server/mvnw[m[36m:[m[32m209[m[36m:[m	    return new java.net.[1;31mPassword[mAuthentication( System.getenv( "MVNW_USERNAME" ), System.getenv( "MVNW_[1;31mPASSWORD[m" ).toCharArray() );
+[35mplatform/discovery-server/mvnw.cmd[m[36m:[m[32m26[m[36m:[m@REM   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mplatform/discovery-server/mvnw.cmd[m[36m:[m[32m42[m[36m:[m@SET MVNW_[1;31mPASSWORD[m=
+[35mplatform/discovery-server/mvnw.cmd[m[36m:[m[32m131[m[36m:[mif ($env:MVNW_USERNAME -and $env:MVNW_[1;31mPASSWORD[m) {
+[35mplatform/discovery-server/mvnw.cmd[m[36m:[m[32m132[m[36m:[m  $webclient.Credentials = New-Object System.Net.NetworkCredential($env:MVNW_USERNAME, $env:MVNW_[1;31mPASSWORD[m)
+[35mservices/expense-service/mvnw[m[36m:[m[32m28[m[36m:[m#   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mservices/expense-service/mvnw[m[36m:[m[32m149[m[36m:[m  unset MVNW_VERBOSE MVNW_USERNAME MVNW_[1;31mPASSWORD[m MVNW_REPOURL || :
+[35mservices/expense-service/mvnw[m[36m:[m[32m189[m[36m:[mcase "${MVNW_[1;31mPASSWORD[m:+has-[1;31mpassword[m}" in
+[35mservices/expense-service/mvnw[m[36m:[m[32m190[m[36m:[m'') MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mservices/expense-service/mvnw[m[36m:[m[32m191[m[36m:[mhas-[1;31mpassword[m) [ -n "${MVNW_USERNAME-}" ] || MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mservices/expense-service/mvnw[m[36m:[m[32m207[m[36m:[m	  protected java.net.[1;31mPassword[mAuthentication get[1;31mPassword[mAuthentication()
+[35mservices/expense-service/mvnw[m[36m:[m[32m209[m[36m:[m	    return new java.net.[1;31mPassword[mAuthentication( System.getenv( "MVNW_USERNAME" ), System.getenv( "MVNW_[1;31mPASSWORD[m" ).toCharArray() );
+[35mservices/expense-service/mvnw.cmd[m[36m:[m[32m26[m[36m:[m@REM   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mservices/expense-service/mvnw.cmd[m[36m:[m[32m42[m[36m:[m@SET MVNW_[1;31mPASSWORD[m=
+[35mservices/expense-service/mvnw.cmd[m[36m:[m[32m131[m[36m:[mif ($env:MVNW_USERNAME -and $env:MVNW_[1;31mPASSWORD[m) {
+[35mservices/expense-service/mvnw.cmd[m[36m:[m[32m132[m[36m:[m  $webclient.Credentials = New-Object System.Net.NetworkCredential($env:MVNW_USERNAME, $env:MVNW_[1;31mPASSWORD[m)
+[35mservices/expense-service/pom.xml[m[36m:[m[32m65[m[36m:[m		<!-- Validate [1;31mJWT[m access tokens -->
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m14[m[36m:[mimport org.springframework.security.oauth2.[1;31mjwt[m.[1;31mJwt[m;
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m15[m[36m:[mimport org.springframework.security.oauth2.[1;31mjwt[m.[1;31mJwt[mDecoder;
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m16[m[36m:[mimport org.springframework.security.oauth2.[1;31mjwt[m.[1;31mJwt[mValidators;
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m17[m[36m:[mimport org.springframework.security.oauth2.[1;31mjwt[m.Nimbus[1;31mJwt[mDecoder;
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m20[m[36m:[mimport javax.crypto.[1;31mSecret[mKey;
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m21[m[36m:[mimport javax.crypto.spec.[1;31mSecret[mKeySpec;
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m28[m[36m:[m    @Value("${spendwise.security.[1;31mjwt[m.[1;31msecret[m}")
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m29[m[36m:[m    private String [1;31mjwt[m[1;31mSecret[m;
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m32[m[36m:[m    public [1;31mJwt[mDecoder [1;31mjwt[mDecoder() {
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m33[m[36m:[m        byte[] decodedKey = Base64.getDecoder().decode([1;31mjwt[m[1;31mSecret[m);
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m37[m[36m:[m                    "[1;31mJWT[m [1;31msecret[m must contain at least 256 bits"
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m41[m[36m:[m        [1;31mSecret[mKey [1;31msecret[mKey = new [1;31mSecret[mKeySpec(
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m46[m[36m:[m        Nimbus[1;31mJwt[mDecoder decoder = Nimbus[1;31mJwt[mDecoder
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m47[m[36m:[m                .with[1;31mSecret[mKey([1;31msecret[mKey)
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m51[m[36m:[m        OAuth2TokenValidator<[1;31mJwt[m> defaultValidator =
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m52[m[36m:[m                [1;31mJwt[mValidators.createDefaultWithIssuer("spendwise");
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m54[m[36m:[m        OAuth2TokenValidator<[1;31mJwt[m> subjectValidator = [1;31mjwt[m -> {
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m55[m[36m:[m            String subject = [1;31mjwt[m.getSubject();
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m61[m[36m:[m                                "[1;31mJWT[m subject is missing",
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m74[m[36m:[m                                "[1;31mJWT[m subject must be a valid UUID",
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m81[m[36m:[m        OAuth2TokenValidator<[1;31mJwt[m> combinedValidator = [1;31mjwt[m -> {
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m83[m[36m:[m                    defaultValidator.validate([1;31mjwt[m);
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m89[m[36m:[m            return subjectValidator.validate([1;31mjwt[m);
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m92[m[36m:[m        decoder.set[1;31mJwt[mValidator(combinedValidator);
+[35mservices/expense-service/src/main/java/com/spendwise/expense/config/SecurityConfig.java[m[36m:[m[32m119[m[36m:[m                        oauth2.[1;31mjwt[m(Customizer.withDefaults())
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m11[m[36m:[mimport org.springframework.security.oauth2.[1;31mjwt[m.[1;31mJwt[m;
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m28[m[36m:[m            @AuthenticationPrincipal [1;31mJwt[m [1;31mjwt[m
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m30[m[36m:[m        UUID userId = UUID.fromString([1;31mjwt[m.getSubject());
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m37[m[36m:[m            @AuthenticationPrincipal [1;31mJwt[m [1;31mjwt[m
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m39[m[36m:[m        UUID userId = UUID.fromString([1;31mjwt[m.getSubject());
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m47[m[36m:[m            @AuthenticationPrincipal [1;31mJwt[m [1;31mjwt[m
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m49[m[36m:[m        UUID userId = UUID.fromString([1;31mjwt[m.getSubject());
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m58[m[36m:[m            @AuthenticationPrincipal [1;31mJwt[m [1;31mjwt[m
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m60[m[36m:[m        UUID userId = UUID.fromString([1;31mjwt[m.getSubject());
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m73[m[36m:[m            @AuthenticationPrincipal [1;31mJwt[m [1;31mjwt[m
+[35mservices/expense-service/src/main/java/com/spendwise/expense/controller/ExpenseController.java[m[36m:[m[32m75[m[36m:[m        UUID userId = UUID.fromString([1;31mjwt[m.getSubject());
+[35mservices/expense-service/src/main/java/com/spendwise/expense/security/JwtAuthenticationFilter.java[m[36m:[m[32m3[m[36m:[mpublic class [1;31mJwt[mAuthenticationFilter {
+[35mservices/expense-service/src/main/resources/application.yml[m[36m:[m[32m11[m[36m:[m    [1;31mpassword[m: aman123
+[35mservices/identity-service/mvnw[m[36m:[m[32m28[m[36m:[m#   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mservices/identity-service/mvnw[m[36m:[m[32m149[m[36m:[m  unset MVNW_VERBOSE MVNW_USERNAME MVNW_[1;31mPASSWORD[m MVNW_REPOURL || :
+[35mservices/identity-service/mvnw[m[36m:[m[32m189[m[36m:[mcase "${MVNW_[1;31mPASSWORD[m:+has-[1;31mpassword[m}" in
+[35mservices/identity-service/mvnw[m[36m:[m[32m190[m[36m:[m'') MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mservices/identity-service/mvnw[m[36m:[m[32m191[m[36m:[mhas-[1;31mpassword[m) [ -n "${MVNW_USERNAME-}" ] || MVNW_USERNAME='' MVNW_[1;31mPASSWORD[m='' ;;
+[35mservices/identity-service/mvnw[m[36m:[m[32m207[m[36m:[m	  protected java.net.[1;31mPassword[mAuthentication get[1;31mPassword[mAuthentication()
+[35mservices/identity-service/mvnw[m[36m:[m[32m209[m[36m:[m	    return new java.net.[1;31mPassword[mAuthentication( System.getenv( "MVNW_USERNAME" ), System.getenv( "MVNW_[1;31mPASSWORD[m" ).toCharArray() );
+[35mservices/identity-service/mvnw.cmd[m[36m:[m[32m26[m[36m:[m@REM   MVNW_USERNAME/MVNW_[1;31mPASSWORD[m - user and [1;31mpassword[m for downloading maven
+[35mservices/identity-service/mvnw.cmd[m[36m:[m[32m42[m[36m:[m@SET MVNW_[1;31mPASSWORD[m=
+[35mservices/identity-service/mvnw.cmd[m[36m:[m[32m131[m[36m:[mif ($env:MVNW_USERNAME -and $env:MVNW_[1;31mPASSWORD[m) {
+[35mservices/identity-service/mvnw.cmd[m[36m:[m[32m132[m[36m:[m  $webclient.Credentials = New-Object System.Net.NetworkCredential($env:MVNW_USERNAME, $env:MVNW_[1;31mPASSWORD[m)
+[35mservices/identity-service/pom.xml[m[36m:[m[32m19[m[36m:[m	<description>User registration, authentication and [1;31mJWT[m issuance</description>
+[35mservices/identity-service/pom.xml[m[36m:[m[32m66[m[36m:[m		<!-- [1;31mJWT[m creation and cryptographic support -->
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m3[m[36m:[mimport com.nimbusds.jose.jwk.source.Immutable[1;31mSecret[m;
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m7[m[36m:[mimport org.springframework.security.oauth2.[1;31mjwt[m.[1;31mJwt[mEncoder;
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m8[m[36m:[mimport org.springframework.security.oauth2.[1;31mjwt[m.Nimbus[1;31mJwt[mEncoder;
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m10[m[36m:[mimport javax.crypto.[1;31mSecret[mKey;
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m11[m[36m:[mimport javax.crypto.spec.[1;31mSecret[mKeySpec;
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m15[m[36m:[mpublic class [1;31mJwt[mConfig {
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m17[m[36m:[m    @Value("${spendwise.security.[1;31mjwt[m.[1;31msecret[m}")
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m18[m[36m:[m    private String [1;31mjwt[m[1;31mSecret[m;
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m21[m[36m:[m    public [1;31mSecret[mKey [1;31mjwt[m[1;31mSecret[mKey() {
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m24[m[36m:[m                .decode([1;31mjwt[m[1;31mSecret[m);
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m28[m[36m:[m                    "[1;31mJWT[m [1;31msecret[m must contain at least 256 bits"
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m32[m[36m:[m        return new [1;31mSecret[mKeySpec(
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m39[m[36m:[m    public [1;31mJwt[mEncoder [1;31mjwt[mEncoder([1;31mSecret[mKey [1;31mjwt[m[1;31mSecret[mKey) {
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m41[m[36m:[m        return new Nimbus[1;31mJwt[mEncoder(
+[35mservices/identity-service/src/main/java/com/spendwise/identity/config/JwtConfig.java[m[36m:[m[32m42[m[36m:[m                new Immutable[1;31mSecret[m<>([1;31mjwt[m[1;31mSecret[mKey)

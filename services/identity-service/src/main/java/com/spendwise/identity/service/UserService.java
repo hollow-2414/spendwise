@@ -6,7 +6,6 @@ import com.spendwise.identity.entity.User;
 import com.spendwise.identity.exception.UserAlreadyExistsException;
 import com.spendwise.identity.mapper.UserMapper;
 import com.spendwise.identity.repository.UserRepository;
-import jakarta.validation.constraints.Email;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
