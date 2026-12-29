@@ -11,6 +11,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.Locale;
+import java.util.UUID;
 
 @Service
 @RequiredArgsConstructor
@@ -19,8 +20,9 @@ public class AuthService {
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
     private final JwtService jwtService;
+    private final RefreshTokenService refreshTokenService;
 
-    @Transactional(readOnly = true)
+    @Transactional
     public AuthResponse login(LoginRequest request) {
 
         String email = request.email()
@@ -43,8 +45,16 @@ public class AuthService {
 
         String accessToken = jwtService.generateAccessToken(user);
 
+        UUID familyId = UUID.randomUUID();
+
+        String refreshToken = refreshTokenService.createRefreshToken(
+                user,
+                familyId
+        );
+
         return new AuthResponse(
                 accessToken,
+                refreshToken,
                 "Bearer",
                 jwtService.getAccessTokenExpirySeconds()
         );
